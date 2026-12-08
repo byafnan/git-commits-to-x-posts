@@ -1,6 +1,6 @@
-[![tests](https://github.com/byafnan/x-weekly/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/x-weekly/actions/workflows/tests.yml)
+[![tests](https://github.com/byafnan/git-commits-to-x-posts/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/git-commits-to-x-posts/actions/workflows/tests.yml)
 
-# x-weekly
+# git-commits-to-x-posts
 
 How I keep my X account ([@afnanamrdn](https://x.com/afnanamrdn)) active with one post a day about my code, for free.
 
