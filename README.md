@@ -2,9 +2,9 @@
 
 # git-commits-to-x-posts
 
-How I keep my X account ([@afnanamrdn](https://x.com/afnanamrdn)) active with one post a day about my code, for free.
+How I keep my X account ([@afnanamrdn](https://x.com/afnanamrdn)) active with a couple of posts a day about my code and dev trends, for free.
 
-The X API now charges per post, so this skips it. Every Sunday night I look at what changed in my repos, draft a week of posts, approve them, and queue them with X's own scheduler. That's about ten minutes a week.
+The X API now charges per post, so this skips it. Every Sunday night I look at what changed in my repos and what developers are talking about, draft next Monday to Sunday, approve it in one go, and queue the posts at Malaysia peak times with X's own scheduler. That's about ten minutes a week.
 
 ## How it works
 
