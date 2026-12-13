@@ -18,6 +18,8 @@ my repos ──git log──▶ collect.py ──▶ drafts ──▶ I approve 
 4. Approved posts are scheduled in the x.com web composer, which is free.
 5. Each post goes into [history.md](history.md), so later posts don't repeat an angle.
 
+Posting alone doesn't grow a new account, so twice a day there's also a short engagement round: replies to comments on my posts, replies to other developers' posts, and a few accounts worth following. Every reply and follow is approved by me first. See [Engagement](PLAYBOOK.md#engagement) for the rules.
+
 ## Example
 
 ```

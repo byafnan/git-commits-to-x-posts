@@ -43,6 +43,24 @@ These are the rules I follow every Sunday when I draft the week's posts.
 - **Strongest posts** go Tue–Thu at 21:00.
 - **Reply** to comments within the first hour.
 
+## Engagement
+
+X holds back new accounts ("graduated access": less reach, not in search) until it sees real people interacting. So twice a day, about an hour after a post goes out, I do a short round:
+
+- **Comments on my posts.** Answer every real reply or question from the last 48 hours.
+- **Other developers.** Up to 8 replies a round to fresh posts in my niche (Python, C#/.NET, C++, JavaScript, Git, open source, AI coding tools, CS fundamentals).
+  - Posts under 12 hours old with few replies yet, so a reply can still be seen.
+  - Accounts a few times my size, or project and maintainer accounts.
+  - Best when I've built something related and can say what I found.
+- **Follows.** Up to 10 a round, 20 a day, of people who post mostly about my niche and are active this month. Never follow-then-unfollow.
+
+Replies follow the same voice rules as posts, plus:
+
+- Each reply adds something: a fact, my own experience, a precise question, or a correction with a source. No "great post".
+- No links and no hashtags in replies. No likes, reposts or DMs in bulk.
+- At most 20 replies to others a day, one per account per day, and nothing on posts older than 48 hours.
+- I approve every reply and follow before it happens. If X shows any warning, the round stops.
+
 ## Sunday routine
 
 A reminder fires every Sunday at 21:00. I run the planner, get one table for the next Monday to Sunday, approve it, and the posts are queued.
